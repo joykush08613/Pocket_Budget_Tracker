@@ -1,0 +1,276 @@
+/* Custom Premium Black & Gold Mobile UI Layout */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0f17; /* Dark midnight background for contrast */
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+/* Smartphone Shell Layout Constraints */
+.app-shell {
+    width: 100%;
+    max-width: 450px;
+    background: #121824; /* Sleek charcoal card background */
+    min-height: 92vh;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba(212, 175, 55, 0.15); /* Subtly defined gold border */
+}
+
+header {
+    background: linear-gradient(135deg, #161f30, #0b0f17);
+    color: white;
+    padding: 28px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #f3e5ab, #d4af37, #aa7c11); /* Metallic gold text gradient */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header p {
+    font-size: 12px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+/* High Visibility Wallet Balance Dashboard */
+.budget-card {
+    background: #1a2333; /* Slightly lighter tone for the main visibility panel */
+    margin: -15px 16px 16px 16px;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    position: relative;
+    z-index: 10;
+    border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.budget-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 16px;
+}
+
+.budget-stats small {
+    color: #94a3b8;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 11px;
+    display: block;
+    margin-bottom: 2px;
+    letter-spacing: 0.5px;
+}
+
+#remaining-amount {
+    font-size: 28px;
+    color: #f3e5ab; /* Soft gold for high-contrast reading */
+    font-weight: 800;
+}
+
+.text-right { text-align: right; }
+
+#total-spent {
+    color: #ffffff;
+}
+
+/* Visual Bar Framework Metrics */
+.progress-bar-container {
+    width: 100%;
+    height: 8px;
+    background-color: #0b0f17;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #aa7c11, #d4af37); /* Gold gradient progress tracking */
+    transition: width 0.4s ease, background-color 0.3s ease;
+}
+
+.budget-limit-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.text-btn {
+    background: none;
+    border: none;
+    color: #d4af37;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.text-btn:hover {
+    color: #f3e5ab;
+}
+
+/* Operational Logging Controls Form Layout */
+.form-container {
+    padding: 0 16px 20px 16px;
+    border-bottom: 8px solid #0b0f17;
+}
+
+.form-container h3, .history-container h3 {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #243147;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    background: #161f30;
+    color: #ffffff;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #d4af37; /* Gold ring focus indicator */
+}
+
+/* Style custom options dropdown text for dark mode readability */
+select option {
+    background: #161f30;
+    color: white;
+}
+
+#expense-amount { width: 45%; }
+#expense-category { width: 55%; }
+
+/* Solid Matte Black Primary Interaction Button with Gold Glow on Hover */
+#add-expense-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #d4af37, #aa7c11);
+    color: #0b0f17; /* Dark text on gold button for perfect contrast */
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.2);
+    transition: all 0.2s;
+}
+
+#add-expense-btn:hover {
+    background: linear-gradient(135deg, #f3e5ab, #d4af37);
+    box-shadow: 0 6px 18px rgba(212, 175, 55, 0.4);
+}
+
+#add-expense-btn:active { transform: scale(0.99); }
+
+/* Ledger History Entry Rows Render Engine Styles */
+.history-container {
+    padding: 20px 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #121824;
+}
+
+.expense-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px;
+    background: #161f30;
+    border: 1px solid #243147;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Subtle gold illumination hover styling for transaction rows */
+.expense-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+.item-left h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.item-left small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.item-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.item-amount {
+    font-weight: 700;
+    font-size: 15px;
+    color: #f8fafc;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #ef4444;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 4px;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+}
+
+.delete-btn:hover {
+    opacity: 1;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pocket Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-shell">
+        <header>
+            <h1>💰 PocketBudget</h1>
+            <p>Track your spending, save your coins</p>
+        </header>
+
+        <section class="budget-card">
+            <div class="budget-stats">
+                <div>
+                    <small>Remaining</small>
+                    <h2 id="remaining-amount">Ksh 0</h2>
+                </div>
+                <div class="text-right">
+                    <small>Total Spent</small>
+                    <h3 id="total-spent">Ksh 0</h3>
+                </div>
+            </div>
+            
+            <div class="progress-bar-container">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <div class="budget-limit-label">
+                <span>Budget Limit: <strong id="limit-display">Ksh 0</strong></span>
+                <button id="edit-budget-btn" class="text-btn">Edit Limit</button>
+            </div>
+        </section>
+
+        <section class="form-container">
+            <h3>Log New Expense</h3>
+            <div class="form-row">
+                <input type="number" id="expense-amount" placeholder="Amount (Ksh)" min="1">
+                <select id="expense-category">
+                    <option value="Food">🍔 Food</option>
+                    <option value="Transport">🚗 Transport</option>
+                    <option value="Rent">🏠 Rent & Bills</option>
+                    <option value="Entertainment">🎉 Fun / Leisure</option>
+                    <option value="Other">📦 Other Essential</option>
+                </select>
+            </div>
+            <input type="text" id="expense-note" placeholder="What did you buy? (e.g. Lunch)">
+            <button id="add-expense-btn">Add Expense</button>
+        </section>
+
+        <main class="history-container">
+            <h3>Recent Transactions</h3>
+            <div id="expense-list" class="expense-list">
+                </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
